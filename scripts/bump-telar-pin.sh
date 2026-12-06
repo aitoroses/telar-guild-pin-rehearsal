@@ -18,7 +18,7 @@ case "${1:-}" in
         ;;
 esac
 
-signer=aitoroses/telar/.github/workflows/release.yml
+signer=aitoroses/telar-release-rehearsal/.github/workflows/release.yml
 repo=${signer%%/.github/*}
 current=$(jq -r .tag telar-pin.json)
 tag=$(gh release view --repo "$repo" --json tagName --jq .tagName)
